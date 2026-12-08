@@ -2,6 +2,10 @@
 
 # Develop an Android Application Implementing AIDL Server and Client
 
+
+#### Name: Khamalraaj S
+#### Roll.No: 212224230122
+
 ## AIM
 
 To develop an Android application using AIDL (Android Interface Definition Language), where the server provides random colours through a Bound Service and the client receives the colours to change a button's background colour.
@@ -315,11 +319,21 @@ Location: `app/src/main/AndroidManifest.xml`
 **Sample Output:**
 
 - Initial screen: Button displays "Change Button Color".
-- First click: Button changes to Red.
-- Second click: Button changes to Blue.
-- Third click: Button changes to Green.
 
-*Note: The colours are random, so the actual sequence may be different. Attach screenshots of your running Client application showing the button before and after changing colours.*
+
+<img width="1436" height="853" alt="image" src="https://github.com/user-attachments/assets/212b0ddb-7da3-4287-8de1-b5e19dc60dde" />
+<img width="1430" height="904" alt="image" src="https://github.com/user-attachments/assets/acffeec4-ffba-42c0-b200-663b77727659" />
+
+
+
+
+- After color change:
+
+  
+<img width="1447" height="872" alt="image" src="https://github.com/user-attachments/assets/da8c9fba-ff36-4ab8-8803-7a289d9221e7" />
+<img width="1480" height="883" alt="image" src="https://github.com/user-attachments/assets/ce22fe33-650f-455b-86fc-d967da6b3405" />
+
+
 
 ### 4. RESULT
 
